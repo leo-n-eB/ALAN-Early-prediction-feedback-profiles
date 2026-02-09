@@ -1,0 +1,176 @@
+{
+  "description": "NASA-TLX self-report data from prior writing sessions (sessions 0-2). Used to predict behavior in session 3. Dimensions: mental demand, perceived performance, effort, frustration, temporal demand. Scale: 0-20.",
+  "dimensions": ["mental", "perf", "effort", "frust", "temp"],
+  "data": {
+    "92": {
+      "0": {"mental": 16, "perf": 16, "effort": 17, "frust": 8, "temp": 14},
+      "1": {"mental": 13, "perf": 17, "effort": 18, "frust": 3, "temp": 6},
+      "2": {"mental": 12, "perf": 16, "effort": 17, "frust": 14, "temp": 14}
+    },
+    "106": {
+      "0": {"mental": 10, "perf": 15, "effort": 11, "frust": 5, "temp": 5},
+      "1": {"mental": 7, "perf": 16, "effort": 5, "frust": 0, "temp": 12},
+      "2": {"mental": 10, "perf": 15, "effort": 8, "frust": 0, "temp": 0}
+    },
+    "201": {
+      "0": {"mental": 10, "perf": 15, "effort": 10, "frust": 14, "temp": 15},
+      "1": {"mental": 16, "perf": 10, "effort": 14, "frust": 16, "temp": 20},
+      "2": {"mental": 15, "perf": 12, "effort": 15, "frust": 5, "temp": 15}
+    },
+    "112": {
+      "0": {"mental": 15, "perf": 12, "effort": 11, "frust": 7, "temp": 19},
+      "1": {"mental": 17, "perf": 20, "effort": 12, "frust": 11, "temp": 18},
+      "2": {"mental": 12, "perf": 17, "effort": 13, "frust": 10, "temp": 10}
+    },
+    "212": {
+      "0": {"mental": 8, "perf": 15, "effort": 6, "frust": 0, "temp": 0},
+      "1": {"mental": 0, "perf": 20, "effort": 20, "frust": 10, "temp": 0},
+      "2": {"mental": 0, "perf": 10, "effort": 20, "frust": 20, "temp": 0}
+    },
+    "199": {
+      "0": {"mental": 10, "perf": 10, "effort": 10, "frust": 0, "temp": 0},
+      "1": {"mental": 11, "perf": 15, "effort": 5, "frust": 0, "temp": 0},
+      "2": {"mental": 0, "perf": 20, "effort": 0, "frust": 0, "temp": 0}
+    },
+    "206": {
+      "0": {"mental": 13, "perf": 10, "effort": 10, "frust": 10, "temp": 10},
+      "1": {"mental": 10, "perf": 10, "effort": 10, "frust": 10, "temp": 10},
+      "2": {"mental": 10, "perf": 10, "effort": 10, "frust": 10, "temp": 10}
+    },
+    "207": {
+      "1": {"mental": 12, "perf": 9, "effort": 9, "frust": 11, "temp": 7},
+      "2": {"mental": 9, "perf": 15, "effort": 8, "frust": 2, "temp": 5}
+    },
+    "208": {
+      "0": {"mental": 13, "perf": 7, "effort": 17, "frust": 0, "temp": 2},
+      "1": {"mental": 12, "perf": 13, "effort": 1, "frust": 3, "temp": 8},
+      "2": {"mental": 7, "perf": 12, "effort": 14, "frust": 7, "temp": 4}
+    },
+    "210": {
+      "1": {"mental": 10, "perf": 7, "effort": 11, "frust": 8, "temp": 12},
+      "2": {"mental": 10, "perf": 10, "effort": 10, "frust": 10, "temp": 10}
+    },
+    "209": {
+      "0": {"mental": 20, "perf": 2, "effort": 20, "frust": 20, "temp": 17},
+      "1": {"mental": 16, "perf": 15, "effort": 18, "frust": 15, "temp": 15}
+    },
+    "228": {
+      "0": {"mental": 10, "perf": 12, "effort": 9, "frust": 12, "temp": 9},
+      "1": {"mental": 8, "perf": 9, "effort": 8, "frust": 12, "temp": 11},
+      "2": {"mental": 12, "perf": 11, "effort": 9, "frust": 11, "temp": 9}
+    },
+    "231": {
+      "0": {"mental": 20, "perf": 20, "effort": 20, "frust": 20, "temp": 20},
+      "1": {"mental": 12, "perf": 11, "effort": 11, "frust": 9, "temp": 11},
+      "2": {"mental": 13, "perf": 8, "effort": 9, "frust": 6, "temp": 6}
+    },
+    "229": {
+      "0": {"mental": 15, "perf": 18, "effort": 19, "frust": 14, "temp": 8},
+      "1": {"mental": 16, "perf": 18, "effort": 19, "frust": 12, "temp": 12},
+      "2": {"mental": 14, "perf": 15, "effort": 18, "frust": 19, "temp": 13}
+    },
+    "103": {
+      "0": {"mental": 13, "perf": 11, "effort": 12, "frust": 13, "temp": 14},
+      "1": {"mental": 14, "perf": 14, "effort": 13, "frust": 15, "temp": 7},
+      "2": {"mental": 14, "perf": 8, "effort": 5, "frust": 11, "temp": 5}
+    },
+    "109": {
+      "0": {"mental": 5, "perf": 16, "effort": 12, "frust": 5, "temp": 12},
+      "1": {"mental": 9, "perf": 14, "effort": 13, "frust": 8, "temp": 8},
+      "2": {"mental": 7, "perf": 12, "effort": 13, "frust": 5, "temp": 6}
+    },
+    "204": {
+      "0": {"mental": 15, "perf": 9, "effort": 5, "frust": 20, "temp": 0},
+      "1": {"mental": 6, "perf": 14, "effort": 4, "frust": 6, "temp": 12},
+      "2": {"mental": 13, "perf": 6, "effort": 9, "frust": 13, "temp": 13}
+    },
+    "221": {
+      "0": {"mental": 0, "perf": 5, "effort": 5, "frust": 4, "temp": 5},
+      "1": {"mental": 6, "perf": 13, "effort": 10, "frust": 5, "temp": 7},
+      "2": {"mental": 5, "perf": 6, "effort": 6, "frust": 15, "temp": 5}
+    },
+    "198": {
+      "0": {"mental": 7, "perf": 16, "effort": 7, "frust": 0, "temp": 7},
+      "1": {"mental": 5, "perf": 16, "effort": 8, "frust": 0, "temp": 6},
+      "2": {"mental": 15, "perf": 10, "effort": 12, "frust": 7, "temp": 13}
+    },
+    "211": {
+      "0": {"mental": 3, "perf": 13, "effort": 13, "frust": 1, "temp": 13},
+      "1": {"mental": 0, "perf": 15, "effort": 4, "frust": 3, "temp": 0},
+      "2": {"mental": 3, "perf": 13, "effort": 1, "frust": 5, "temp": 4}
+    },
+    "202": {
+      "1": {"mental": 14, "perf": 4, "effort": 15, "frust": 15, "temp": 12},
+      "2": {"mental": 13, "perf": 7, "effort": 13, "frust": 14, "temp": 12}
+    },
+    "197": {
+      "0": {"mental": 15, "perf": 18, "effort": 15, "frust": 19, "temp": 17},
+      "1": {"mental": 18, "perf": 15, "effort": 17, "frust": 20, "temp": 5},
+      "2": {"mental": 15, "perf": 17, "effort": 8, "frust": 16, "temp": 5}
+    },
+    "205": {
+      "0": {"mental": 10, "perf": 15, "effort": 12, "frust": 9, "temp": 10},
+      "1": {"mental": 10, "perf": 10, "effort": 10, "frust": 0, "temp": 10},
+      "2": {"mental": 10, "perf": 11, "effort": 8, "frust": 0, "temp": 10}
+    },
+    "200": {
+      "1": {"mental": 10, "perf": 9, "effort": 10, "frust": 1, "temp": 11},
+      "2": {"mental": 10, "perf": 12, "effort": 10, "frust": 10, "temp": 10}
+    },
+    "214": {
+      "0": {"mental": 12, "perf": 10, "effort": 13, "frust": 15, "temp": 20},
+      "1": {"mental": 11, "perf": 14, "effort": 16, "frust": 12, "temp": 8},
+      "2": {"mental": 12, "perf": 17, "effort": 16, "frust": 12, "temp": 16}
+    },
+    "121": {
+      "0": {"mental": 16, "perf": 16, "effort": 19, "frust": 2, "temp": 3},
+      "1": {"mental": 13, "perf": 18, "effort": 20, "frust": 6, "temp": 3},
+      "2": {"mental": 16, "perf": 13, "effort": 9, "frust": 2, "temp": 3}
+    },
+    "219": {
+      "0": {"mental": 5, "perf": 10, "effort": 8, "frust": 13, "temp": 9},
+      "1": {"mental": 8, "perf": 9, "effort": 11, "frust": 9, "temp": 1},
+      "2": {"mental": 12, "perf": 11, "effort": 16, "frust": 14, "temp": 8}
+    },
+    "230": {
+      "0": {"mental": 13, "perf": 8, "effort": 15, "frust": 14, "temp": 12},
+      "1": {"mental": 12, "perf": 13, "effort": 11, "frust": 14, "temp": 7},
+      "2": {"mental": 14, "perf": 16, "effort": 12, "frust": 11, "temp": 7}
+    },
+    "213": {
+      "0": {"mental": 7, "perf": 10, "effort": 15, "frust": 1, "temp": 1},
+      "1": {"mental": 12, "perf": 8, "effort": 13, "frust": 15, "temp": 8},
+      "2": {"mental": 3, "perf": 14, "effort": 19, "frust": 1, "temp": 3}
+    },
+    "215": {
+      "0": {"mental": 6, "perf": 17, "effort": 16, "frust": 17, "temp": 15},
+      "1": {"mental": 5, "perf": 15, "effort": 8, "frust": 6, "temp": 2},
+      "2": {"mental": 13, "perf": 12, "effort": 13, "frust": 15, "temp": 15}
+    },
+    "223": {
+      "0": {"mental": 5, "perf": 11, "effort": 11, "frust": 20, "temp": 0},
+      "1": {"mental": 0, "perf": 20, "effort": 0, "frust": 0, "temp": 0},
+      "2": {"mental": 0, "perf": 20, "effort": 0, "frust": 0, "temp": 0}
+    },
+    "220": {
+      "0": {"mental": 12, "perf": 15, "effort": 12, "frust": 10, "temp": 8},
+      "1": {"mental": 10, "perf": 15, "effort": 14, "frust": 8, "temp": 11},
+      "2": {"mental": 10, "perf": 13, "effort": 13, "frust": 10, "temp": 10}
+    },
+    "222": {
+      "0": {"mental": 10, "perf": 20, "effort": 15, "frust": 0, "temp": 0},
+      "1": {"mental": 4, "perf": 13, "effort": 6, "frust": 0, "temp": 0},
+      "2": {"mental": 0, "perf": 15, "effort": 0, "frust": 0, "temp": 0}
+    },
+    "224": {
+      "0": {"mental": 1, "perf": 7, "effort": 12, "frust": 0, "temp": 0},
+      "1": {"mental": 1, "perf": 15, "effort": 5, "frust": 0, "temp": 0},
+      "2": {"mental": 0, "perf": 0, "effort": 0, "frust": 0, "temp": 0}
+    },
+    "218": {
+      "0": {"mental": 8, "perf": 8, "effort": 9, "frust": 8, "temp": 9},
+      "1": {"mental": 12, "perf": 12, "effort": 9, "frust": 12, "temp": 11},
+      "2": {"mental": 10, "perf": 10, "effort": 10, "frust": 10, "temp": 10}
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "dataset_info": {
+    "n_texts": 36,
+    "n_students": 36,
+    "n_events_total": 6263,
+    "n_revisions_total": 1904
+  },
+  "profile_distribution": {
+    "FV": 8,
+    "IA": 24,
+    "BC": 4
+  },
+  "revision_types": {
+    "Lexical": 135,
+    "Surface": 1521,
+    "Meaning-oriented": 205,
+    "Organisational": 43
+  },
+  "files_exported": [
+    "events.parquet",
+    "texts_metadata.parquet",
+    "revisions.parquet",
+    "dataset_summary.json"
+  ],
+  "schema": {
+    "events.parquet": {
+      "student_id": "int - Student identifier",
+      "text_id": "int - Text/session identifier",
+      "event_type": "str - 'writing', 'pause', or 'revision'",
+      "event_subtype": "str - Revision type or null",
+      "start_time": "float - Event start time (seconds)",
+      "end_time": "float - Event end time (seconds)",
+      "duration": "float - Event duration (seconds)"
+    },
+    "texts_metadata.parquet": {
+      "student_id": "int - Student identifier",
+      "text_id": "int - Text/session identifier",
+      "total_time": "float - Total session duration (seconds)",
+      "n_ai_checks": "int - Number of AI feedback requests",
+      "ai_timestamps_ms": "str (JSON array) - AI check timestamps in ms"
+    }
+  },
+  "notes": {
+    "event_ordering": "Events are sorted by (start_time, event_type_order) where event_type_order is: writing=0, pause=1, revision=2. This matches the order in extract_timed_events()."
+  }
+}
